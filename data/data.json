@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "ChatGPT",
+      "slug": "chatgpt",
+      "description": "Chatbot AI mạnh mẽ từ OpenAI, có thể trò chuyện, viết code, giải toán và nhiều hơn nữa.",
+      "category": "AI Chat",
+      "category_slug": "ai-chat",
+      "item_details": "<ul><li>✅ Miễn phí với GPT-3.5</li><li>⭐ GPT-4 với ChatGPT Plus ($20/tháng)</li><li>🌍 Hỗ trợ đa ngôn ngữ</li></ul>",
+      "action_buttons": "<a href=\"https://chat.openai.com\" class=\"btn btn-primary\" target=\"_blank\">Truy Cập ChatGPT →</a>",
+      "publish_date": "2024-12-28"
+    },
+    {
+      "id": "2",
+      "name": "Midjourney",
+      "slug": "midjourney",
+      "description": "Công cụ tạo ảnh AI từ văn bản, tạo ra những hình ảnh nghệ thuật tuyệt đẹp.",
+      "category": "AI Art",
+      "category_slug": "ai-art",
+      "item_details": "<ul><li>🎨 Tạo ảnh chất lượng cao</li><li>💎 Các gói từ $10/tháng</li><li>🖼️ Nhiều style nghệ thuật</li></ul>",
+      "action_buttons": "<a href=\"https://midjourney.com\" class=\"btn btn-primary\" target=\"_blank\">Khám Phá Midjourney →</a>",
+      "publish_date": "2024-12-28"
+    },
+    {
+      "id": "3",
+      "name": "GitHub Copilot",
+      "slug": "github-copilot",
+      "description": "Trợ lý lập trình AI giúp viết code nhanh hơn với gợi ý thông minh.",
+      "category": "AI Coding",
+      "category_slug": "ai-coding",
+      "item_details": "<ul><li>💻 Hỗ trợ nhiều ngôn ngữ</li><li>🎓 Miễn phí cho students</li><li>⚡ Tích hợp VS Code</li></ul>",
+      "action_buttons": "<a href=\"https://github.com/features/copilot\" class=\"btn btn-primary\" target=\"_blank\">Dùng Copilot →</a>",
+      "publish_date": "2024-12-28"
+    },
+    {
+      "id": "4",
+      "name": "Copy.ai",
+      "slug": "copy-ai",
+      "description": "Tạo nội dung marketing, blog posts, và copy quảng cáo bằng AI.",
+      "category": "AI Writing",
+      "category_slug": "ai-writing",
+      "item_details": "<ul><li>✍️ 90+ templates</li><li>🆓 Free plan có sẵn</li><li>📝 SEO optimization</li></ul>",
+      "action_buttons": "<a href=\"https://copy.ai\" class=\"btn btn-primary\" target=\"_blank\">Thử Copy.ai →</a>",
+      "publish_date": "2024-12-28"
+    },
+    {
+      "id": "5",
+      "name": "Stable Diffusion",
+      "slug": "stable-diffusion",
+      "description": "Mô hình AI tạo ảnh open-source, chạy được trên máy tính cá nhân.",
+      "category": "AI Art",
+      "category_slug": "ai-art",
+      "item_details": "<ul><li>🆓 Hoàn toàn miễn phí</li><li>💻 Chạy local</li><li>🔓 Open source</li></ul>",
+      "action_buttons": "<a href=\"https://stability.ai\" class=\"btn btn-primary\" target=\"_blank\">Tìm Hiểu Thêm →</a>",
+      "publish_date": "2024-12-28"
+    },
+    {
+      "id": "6",
+      "name": "Claude",
+      "slug": "claude",
+      "description": "AI assistant từ Anthropic, được thiết kế an toàn và hữu ích.",
+      "category": "AI Chat",
+      "category_slug": "ai-chat",
+      "item_details": "<ul><li>🧠 Context window lớn</li><li>📚 Phân tích tài liệu</li><li>🆓 Free tier</li></ul>",
+      "action_buttons": "<a href=\"https://claude.ai\" class=\"btn btn-primary\" target=\"_blank\">Chat với Claude →</a>",
+      "publish_date": "2024-12-28"
+    }
+  ],
+  "categories": [
+    {
+      "name": "AI Chat",
+      "slug": "ai-chat"
+    },
+    {
+      "name": "AI Art",
+      "slug": "ai-art"
+    },
+    {
+      "name": "AI Coding",
+      "slug": "ai-coding"
+    },
+    {
+      "name": "AI Writing",
+      "slug": "ai-writing"
+    }
+  ]
+}
